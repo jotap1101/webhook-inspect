@@ -34,7 +34,7 @@
     "drizzle-orm": "^0.44.7",
     "drizzle-seed": "^0.3.1",
     "drizzle-zod": "^0.8.3",
-    "fastify": "^5.6.1",
+    "fastify": "^5.7.3",
     "fastify-type-provider-zod": "^6.1.0",
     "pg": "^8.16.3",
     "uuidv7": "^1.0.2",
